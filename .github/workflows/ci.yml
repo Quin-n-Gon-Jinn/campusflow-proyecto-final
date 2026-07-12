@@ -1,0 +1,44 @@
+name: CampusFlow CI
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+    branches: [main, master]
+
+jobs:
+  test-and-build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Descargar código
+        uses: actions/checkout@v4
+
+      - name: Configurar Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: |
+            backend/package-lock.json
+            frontend/package-lock.json
+
+      - name: Instalar backend
+        run: npm ci
+        working-directory: backend
+
+      - name: Ejecutar pruebas backend
+        run: npm test
+        working-directory: backend
+
+      - name: Instalar frontend
+        run: npm ci
+        working-directory: frontend
+
+      - name: Ejecutar pruebas frontend
+        run: npm test
+        working-directory: frontend
+
+      - name: Construir frontend
+        run: npm run build
+        working-directory: frontend
