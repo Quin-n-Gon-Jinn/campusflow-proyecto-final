@@ -1,0 +1,91 @@
+{
+  "events": [
+    {
+      "id": 1,
+      "title": "Conferencia de Inteligencia Artificial",
+      "description": "Tendencias actuales de inteligencia artificial aplicada a la educación y la industria.",
+      "type": "Conferencia",
+      "date": "2026-07-20",
+      "time": "10:00",
+      "location": "Auditorio Central",
+      "capacity": 120,
+      "status": "Próximo"
+    },
+    {
+      "id": 2,
+      "title": "Taller de Desarrollo Web con React",
+      "description": "Sesión práctica para crear interfaces modernas mediante componentes reutilizables.",
+      "type": "Taller",
+      "date": "2026-07-24",
+      "time": "15:00",
+      "location": "Laboratorio 302",
+      "capacity": 35,
+      "status": "Próximo"
+    },
+    {
+      "id": 3,
+      "title": "Seminario de Ciberseguridad",
+      "description": "Buenas prácticas para proteger aplicaciones web y datos institucionales.",
+      "type": "Seminario",
+      "date": "2026-08-02",
+      "time": "09:00",
+      "location": "Sala de Conferencias",
+      "capacity": 80,
+      "status": "Próximo"
+    }
+  ],
+  "participants": [
+    {
+      "id": 1,
+      "firstName": "Lucía",
+      "lastName": "Torres Mendoza",
+      "email": "lucia.torres@continental.edu.pe",
+      "code": "202610001",
+      "type": "Estudiante"
+    },
+    {
+      "id": 2,
+      "firstName": "Carlos",
+      "lastName": "Ramírez Soto",
+      "email": "carlos.ramirez@continental.edu.pe",
+      "code": "DOC-1042",
+      "type": "Docente"
+    },
+    {
+      "id": 3,
+      "firstName": "María",
+      "lastName": "Paredes León",
+      "email": "maria.paredes@continental.edu.pe",
+      "code": "202610087",
+      "type": "Estudiante"
+    },
+    {
+      "id": 4,
+      "firstName": "Anthony",
+      "lastName": "Ayala",
+      "email": "anthony.ayala@continental.edu.pe",
+      "code": "U20260001",
+      "type": "Estudiante"
+    }
+  ],
+  "enrollments": [
+    {
+      "id": 1,
+      "eventId": 1,
+      "participantId": 1,
+      "registeredAt": "2026-07-10T15:30:00.000Z"
+    },
+    {
+      "id": 2,
+      "eventId": 2,
+      "participantId": 2,
+      "registeredAt": "2026-07-11T18:10:00.000Z"
+    },
+    {
+      "id": 3,
+      "eventId": 3,
+      "participantId": 4,
+      "registeredAt": "2026-07-12T16:31:20.749Z"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "name": "campusflow-backend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "API REST para la gestión de eventos universitarios CampusFlow.",
+  "main": "src/server.js",
+  "scripts": {
+    "dev": "nodemon src/server.js",
+    "start": "node src/server.js",
+    "test": "jest --runInBand"
+  },
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "jest": "^30.4.2",
+    "nodemon": "^3.1.14",
+    "supertest": "^7.2.2"
+  }
+}
